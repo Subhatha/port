@@ -1,0 +1,169 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background: #0b0c10;
+  color: white;
+  line-height: 1.6;
+}
+
+
+.gradient-bg {
+  position: fixed;
+  width: 800px;
+  height: 800px;
+  background: radial-gradient(circle, #7f5af0, transparent 70%);
+  filter: blur(150px);
+  top: -300px;
+  left: -300px;
+  z-index: -1;
+}
+
+.container {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+
+.header {
+  position: fixed;
+  width: 100%;
+  backdrop-filter: blur(10px);
+  background: rgba(0,0,0,0.4);
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+  z-index: 1000;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 70px;
+}
+
+.nav-links a {
+  margin-left: 30px;
+  text-decoration: none;
+  color: white;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #7f5af0;
+}
+
+.hire-btn {
+  padding: 8px 18px;
+  background: #1dbf73;
+  border-radius: 25px;
+}
+
+
+main {
+  padding-top: 100px;
+}
+
+
+.hero {
+  padding: 120px 0;
+}
+
+.hero h1 {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 800;
+}
+
+.hero span {
+  background: linear-gradient(90deg, #7f5af0, #00bfff);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.hero p {
+  margin-top: 20px;
+  max-width: 600px;
+  opacity: 0.7;
+}
+
+.hero-actions {
+  margin-top: 40px;
+}
+
+.btn-primary,
+.btn-secondary {
+  padding: 14px 28px;
+  border-radius: 30px;
+  text-decoration: none;
+  color: white;
+  display: inline-block;
+  margin-right: 15px;
+}
+
+.btn-primary {
+  background: #7f5af0;
+}
+
+.btn-secondary {
+  border: 1px solid #444;
+}
+
+
+.section {
+  padding: 120px 0;
+}
+
+.section h2 {
+  margin-bottom: 40px;
+}
+
+
+.work-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.work-card {
+  background: rgba(255,255,255,0.03);
+  padding: 40px;
+  border-radius: 20px;
+  transition: 0.3s;
+}
+
+.work-card:hover {
+  transform: translateY(-8px);
+  background: rgba(255,255,255,0.06);
+}
+
+
+.about p {
+  max-width: 600px;
+}
+
+
+.cta {
+  text-align: center;
+}
+
+.cta-btn {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 16px 40px;
+  background: #1dbf73;
+  border-radius: 40px;
+  text-decoration: none;
+  color: white;
+}
+
+
+footer {
+  padding: 40px 20px;
+  text-align: center;
+  opacity: 0.5;
+}
